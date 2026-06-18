@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Data Extraction Rules Section -->
+    <data-extraction-rules>
+        <cloud-backup>
+            <!-- Exclude appsflyer-data from cloud backup -->
+            <exclude domain="sharedpref" path="appsflyer-data"/>
+        </cloud-backup>
+        <device-transfer>
+            <!-- Exclude appsflyer-data from device transfer -->
+            <exclude domain="sharedpref" path="appsflyer-data"/>
+        </device-transfer>
+    </data-extraction-rules>
+
+    <!-- Full Backup Content Section -->
+    <full-backup-content>
+        <!-- Exclude appsflyer-data from full backup -->
+        <exclude domain="sharedpref" path="appsflyer-data"/>
+    </full-backup-content>
+
+</PreferenceScreen>
